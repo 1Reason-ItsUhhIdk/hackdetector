@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "hackdetector",
+  "version": "${version}",
+  "name": "Hack Detector",
+  "description": "Flags suspicious player behavior (speed, flight, killaura-style rotation snapping) and shows a fake 'Player Hacking: {name}' achievement toast. Fully configurable in-game.",
+  "authors": [
+    "You"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/hackdetector/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hackdetector.mod.HackDetectorClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}

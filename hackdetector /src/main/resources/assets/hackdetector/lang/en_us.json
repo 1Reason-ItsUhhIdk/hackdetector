@@ -1,0 +1,21 @@
+{
+  "key.hackdetector.open_config": "Open Hack Detector Settings",
+  "key.categories.hackdetector": "Hack Detector",
+
+  "hackdetector.toast.title": "Achievement Get!",
+  "hackdetector.toast.subtitle": "Player Hacking: %s",
+
+  "hackdetector.config.title": "Hack Detector Settings",
+  "hackdetector.config.enabled": "Detector Enabled",
+  "hackdetector.config.action_toast": "Show Achievement Toast",
+  "hackdetector.config.action_chat": "Print Chat Message",
+  "hackdetector.config.action_sound": "Play Alert Sound",
+  "hackdetector.config.detect_speed": "Detect Speed Hacks",
+  "hackdetector.config.detect_flight": "Detect Flight/No-Fall",
+  "hackdetector.config.detect_killaura": "Detect KillAura (rotation snapping)",
+  "hackdetector.config.speed_threshold": "Speed Threshold: %.2f blocks/tick",
+  "hackdetector.config.flight_ticks": "Airborne Ticks Before Flag: %d",
+  "hackdetector.config.rotation_snap": "Rotation Snap Angle: %.0f°",
+  "hackdetector.config.cooldown": "Per-Player Cooldown: %ds",
+  "hackdetector.config.save_close": "Save & Close"
+}
